@@ -41,7 +41,8 @@ SEO Title и SEO Description для метаполей Yoast SEO.
 <img width="2380" height="976" alt="image" src="https://github.com/user-attachments/assets/882ce1d5-76b4-4dc8-bc71-c0ca747867f4" />
 
 <img width="1166" height="765" alt="image" src="https://github.com/user-attachments/assets/225943f9-0704-446f-a4b6-c535d15d9bca" />
-<img width="947" height="1201" alt="image" src="https://github.com/user-attachments/assets/308424c7-61e1-447f-a809-cf920bf8a394" />
+<img width="891" height="1184" alt="image" src="https://github.com/user-attachments/assets/43a89548-87e8-4304-8628-55e757ea91f4" />
+
 
 
 
