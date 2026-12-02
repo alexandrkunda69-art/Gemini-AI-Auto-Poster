@@ -51,12 +51,14 @@ SEO Title и SEO Description для метаполей Yoast SEO.
 берёт первую непустую строку текста после тега <img> и записывает её в атрибут alt (удаляя исходную строку из текста поста);
 
 берёт вторую строку и записывает её в title.
-<img width="1780" height="804" alt="image" src="https://github.com/user-attachments/assets/63ea33e4-1028-4ae6-acea-cf2a31706a3a" />
+
 Было:
 <img width="1535" height="769" alt="image" src="https://github.com/user-attachments/assets/1b0d90b3-bc5d-4b4f-bd3b-56723acbb49c" />
 
 Стало:
 <img width="1617" height="725" alt="image" src="https://github.com/user-attachments/assets/aa128cc5-5916-42fd-82b5-21cee29a361d" />
+
+<img width="1780" height="804" alt="image" src="https://github.com/user-attachments/assets/63ea33e4-1028-4ae6-acea-cf2a31706a3a" />
 
 Что есть в репозитории и на что обратить внимание
 Gemini-auto-poster.php — основной файл плагина (админка, работа с CSV, запросы к Gemini API через cURL/прокси, создание черновика и обработка атрибутов изображений).
